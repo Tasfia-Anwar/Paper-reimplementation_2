@@ -1,0 +1,17 @@
+Model,Property,Bond_Type,Mean,Std
+quantum,gap,single,-0.5301134,0.0
+quantum,gap,double,1.842003,0.0
+quantum,gap,triple,-0.1912402,0.0
+quantum,gap,aromatic,0.99732256,0.0
+classical,gap,single,-0.080262974,0.0
+classical,gap,double,-3.0347888,0.0
+classical,gap,triple,-0.94282347,0.0
+classical,gap,aromatic,-1.4715269,0.0
+quantum,mu,single,0.4570995,0.0
+quantum,mu,double,2.0250928,0.0
+quantum,mu,triple,-0.61192495,0.0
+quantum,mu,aromatic,0.12728761,0.0
+classical,mu,single,0.4931299,0.0
+classical,mu,double,-1.2333295,0.0
+classical,mu,triple,-1.1292583,0.0
+classical,mu,aromatic,0.1681067,0.0

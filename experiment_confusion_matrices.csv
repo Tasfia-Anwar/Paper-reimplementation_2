@@ -1,0 +1,17 @@
+Model,Property,True_Label,Predicted_Label,Count
+quantum,gap,0,0,51
+quantum,gap,0,1,14
+quantum,gap,1,0,14
+quantum,gap,1,1,71
+classical,gap,0,0,53
+classical,gap,0,1,12
+classical,gap,1,0,24
+classical,gap,1,1,61
+quantum,mu,0,0,28
+quantum,mu,0,1,43
+quantum,mu,1,0,9
+quantum,mu,1,1,70
+classical,mu,0,0,41
+classical,mu,0,1,30
+classical,mu,1,0,13
+classical,mu,1,1,66
